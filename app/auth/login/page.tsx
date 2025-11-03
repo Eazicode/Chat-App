@@ -1,9 +1,11 @@
+import Login from "@/components/EnterEmail";
+
 const LoginPage = () => {
-  return ( 
-    <>
-      <p>this is the login page</p>
-    </>
-   );
-}
- 
+  return (
+    <div>
+      <Login />
+    </div>
+  );
+};
+
 export default LoginPage;

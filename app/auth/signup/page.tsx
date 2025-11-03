@@ -1,9 +1,9 @@
 const SignUpPage = () => {
-  return ( 
+  return (
     <>
-      <p>This is the Signup Page</p>
+      <p className="text-black">This is the Signup Page</p>
     </>
-   );
-}
- 
+  );
+};
+
 export default SignUpPage;
